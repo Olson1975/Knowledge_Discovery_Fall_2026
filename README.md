@@ -36,22 +36,23 @@ This file contains all data cleaning and transformation steps, including:
 - Exporting the final dataset for Weka (`.csv` or `.arff`)
 
 ### **2. `cleaned_dataset.csv`**  
-The final dataset produced by the preprocessing script. This is the dataset used in Weka for Assignment 2.
+The final dataset produced by the preprocessing script. This is the dataset used in Jypter Notebook for Assignment 2.
 
-### **3. `Assignment2_Notes.md Naive Bayes classifier`**  
-A summary of the Naive Bayes results, accuracy, confusion matrix, and interpretation.
+### **3. `Assignment2 Naive Bayes classifier`**  
 
-### **4. `Assignment 4: Artificial Neural Networks`**
+### **4. `Assignment 3: Decision Trees, Pruning, and Model Comparison`**
 
-### **5. `Assignment 5: Model Comparison and Optimization`**
+### **5. `Assignment 4: Artificial Neural Networks`**
 
-### **6. `Assignment 6: Clustering and Exploring Patterns Among Movers`**
+### **6. `Assignment 5: Model Comparison and Optimization`**
 
-### **Purpose of this repository`**
+### **7. `Assignment 6: Clustering and Exploring Patterns Among Movers`**
 
-### **`Course learning objectives demostrated`**
+### **8. `Purpose of this repository`**
 
-### **`Author Info`**
+### **9. `Images of Decsions Trees`**
+
+
 
 
 # Assingment Overviews
