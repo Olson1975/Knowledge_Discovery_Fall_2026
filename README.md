@@ -38,10 +38,23 @@ This file contains all data cleaning and transformation steps, including:
 ### **2. `cleaned_dataset.csv`**  
 The final dataset produced by the preprocessing script. This is the dataset used in Weka for Assignment 2.
 
-### **3. `Assignment2_Notes.md`**  
+### **3. `Assignment2_Notes.md Naive Bayes classifier`**  
 A summary of the Naive Bayes results, accuracy, confusion matrix, and interpretation.
 
-### **4. `Assignment 3`**
+### **4. `Assignment 4: Artificial Neural Networks`**
+
+### **5. `Assignment 5: Model Comparison and Optimization`**
+
+### **6. `Assignment 6: Clustering and Exploring Patterns Among Movers`**
+
+### **Purpose of this repository`**
+
+### **`Course learning objectives demostrated`**
+
+### **`Author Info`**
+
+
+# Assingment Overviews
 
 ## **Assignment 2 Overview**
 
@@ -90,6 +103,36 @@ Decision Trees
 · scikit-learn
 
 _**Main notebook: a3_decision_tree_experiments.ipynb**_
+
+### **Assignment 4: Artificial Neural Networks**
+
+Assignment 4 continues my Knowledge Discovery analysis of linked historical U.S. Census data by introducing artificial neural networks as another method for predicting internal migration.
+
+The assignment compares a default multilayer perceptron with multiple variations of artificial neural networks. Network hyperparameters were varied, including parameters affecting network size, to examine how architectural choices influence predictive performance. The models were evaluated under consistent experimental conditions and statistical testing was used to determine whether differences among the network configurations were meaningful.
+
+This analysis builds on earlier experiments using Naive Bayes, logistic regression, and decision trees. By comparing neural networks with these previous approaches, the assignment contributes to the larger goal of evaluating which knowledge-discovery methods are most useful for identifying patterns of geographic mobility in this large historical census dataset.
+
+The experiment also considers an important issue in machine learning: whether increasing model complexity actually improves predictive performance. The neural-network comparisons provide another perspective on the trade-off between computational complexity, model flexibility, performance, and generalization.
+
+## **Assignment 5: Model Comparison and Optimization**
+
+Assignment 5 continues my Knowledge Discovery analysis of linked historical U.S. Census data by shifting the focus from individual classification methods to broader model comparison and optimization.
+
+Using the strongest method from previous assignments as a baseline, this assignment explores a wider range of machine-learning approaches, including k-nearest neighbors (KNN), ensemble methods, and support vector machines (SVMs), along with classifiers tested earlier in the project. The goal was to begin with a broad range of models and then follow the most promising results through additional experimentation and tuning.
+
+The analysis emphasizes fair comparison across models while exploring whether techniques such as hyperparameter tuning, feature selection, sampling, and other model-selection strategies can improve predictive performance. Just as importantly, the assignment considers which methods did not perform well and why.
+
+This stage of the project moves beyond asking how an individual algorithm performs and instead asks which combination of model and analytical choices provides the strongest approach for predicting internal migration in the historical census data.
+
+## **Assignment 6: Clustering and Patterns Among Movers**
+
+Assignment 6 shifts the Knowledge Discovery project from supervised prediction to unsupervised exploration of the individuals who moved between census observations. Instead of asking which characteristics predict migration, this assignment asks whether movers themselves can be divided into meaningful subgroups.
+
+The analysis filters the data to positive movement cases and applies k-means clustering, testing multiple values of k and using computational results to select an appropriate number of clusters. The resulting cluster centers are interpreted in substantive terms, and two-dimensional projections are used to visualize the cluster structure.
+
+A second clustering approach, using either expectation-maximization (EM) or hierarchical clustering, is then compared with the k-means solution. The comparison considers both the number and composition of the clusters and evaluates which method provides the clearest and most meaningful explanation of patterns among movers.
+
+This assignment therefore extends the project beyond predicting geographic movement and toward understanding heterogeneity within the migrating population itself.
 
 
 ## **Purpose of This Repository**
